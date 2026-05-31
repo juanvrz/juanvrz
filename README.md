@@ -1,16 +1,30 @@
-## Hi there 👋
+### 👋 Hola, soy Juan
 
-<!--
-**juanvrz/juanvrz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Developer · Ingeniero Informático por la USC**
 
-Here are some ideas to get you started:
+Trabajando con Java/Spring + JavaScript sobre una aplicación de gestión sanitaria en producción.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Galicia, España  
+💼 Abierto a oportunidades 100% remoto
+
+---
+
+#### 🛠️ Stack actual
+
+**Backend:** Java · Spring MVC · Oracle SQL · APIs REST · JUnit · JasperReports · XML  
+**Frontend:** JavaScript · JSP · HTML · CSS  
+**Herramientas:** Docker · Git · Mercurial · SonarQube · Jira  
+**Otros lenguajes:** Python · C  
+**Principios:** Clean Code · SOLID · arquitectura MVC · code review entre pares
+
+#### 🌱 Explorando
+
+Node.js · TypeScript · React · AWS
+
+#### 💡 Intereses
+
+Mercados financieros · inversión · simulaciones · probabilidad
+
+#### 📫 Contacto
+
+[LinkedIn](https://linkedin.com/in/juanalvarezlomba) · juanalvarezlomba@gmail.com
